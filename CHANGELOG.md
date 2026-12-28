@@ -1,5 +1,9 @@
 ## CHANGELOG
 
+### v0.6.6 (2026-12-28)
+
+* Maintenance - Upgrade redis-rs to 1.8
+
 ### v0.6.5 (2025-10-14)
 
 * Maintanence redis-rs to 0.32

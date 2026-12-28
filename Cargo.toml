@@ -24,7 +24,7 @@ include = [
 ]
 
 [dependencies]
-redis = { version = "^0.32", default-features = false }
+redis = { version = "^1.8", default-features = false }
 
 [dev-dependencies]
-doc-comment = "^0.3"
+doc-comment = "^0.3.4"
